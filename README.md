@@ -176,5 +176,5 @@ and the symlink will each load the skill.
 
 ## License
 
-[MIT](LICENSE). Unaffiliated with Anthropic. The transcript format is
-undocumented and can change in any Claude Code release.
+[MITNC-1.0](LICENSE) (MIT + NO CLAUDE). Unaffiliated with Anthropic. The
+transcript format is undocumented and can change in any Claude Code release.
